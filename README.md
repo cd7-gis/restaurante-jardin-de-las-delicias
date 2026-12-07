@@ -18,10 +18,10 @@ Aplicación de consola que permite consultar el menú, registrar pedidos, calcul
 
 ## 🖼️ Vista previa en consola
 
-- **Menú principal y bienvenida:** `![Menú principal y bienvenida](img/menu_1.png)`
-- **Ingreso de nombre y cantidad de platos:** `![Ingreso de nombre y cantidad de platos](img/menu_2_nombre.png)`
-- **Selección de platos y validación de entrada:** `![Selección de platos y validación de entrada](img/seleccion.png)`
-- **Resumen del pedido, pago en efectivo y cambio:** `![Resumen del pedido, pago en efectivo y cambio](img/final.png)`
+- **Menú principal y bienvenida:** ![Menú principal y bienvenida](img/menu_1.png)
+- **Ingreso de nombre y cantidad de platos:** ![Ingreso de nombre y cantidad de platos](img/menu_2_nombre.png)
+- **Selección de platos y validación de entrada:** ![Selección de platos y validación de entrada](img/seleccion.png)
+- **Resumen del pedido, pago en efectivo y cambio:** ![Resumen del pedido, pago en efectivo y cambio](img/final.png)
 
 ## 🗂️ Estructura del proyecto
 
