@@ -16,6 +16,13 @@ Aplicación de consola que permite consultar el menú, registrar pedidos, calcul
 - **Efectivo:** validación del monto recibido y cálculo del cambio.
 - **Resumen:** detalle de los productos solicitados y valor de la compra.
 
+## 🖼️ Vista previa en consola
+
+- **Menú principal y bienvenida:** `![Menú principal y bienvenida](img/menu_1.png)`
+- **Ingreso de nombre y cantidad de platos:** `![Ingreso de nombre y cantidad de platos](img/menu_2_nombre.png)`
+- **Selección de platos y validación de entrada:** `![Selección de platos y validación de entrada](img/seleccion.png)`
+- **Resumen del pedido, pago en efectivo y cambio:** `![Resumen del pedido, pago en efectivo y cambio](img/final.png)`
+
 ## 🗂️ Estructura del proyecto
 
 ```text
